@@ -1,5 +1,9 @@
 # Actividades · Inteligencia artificial, agentes y automatización
 
+![Modelos terminados de las cuatro actividades de la UD05](../assets/actividades_ud05_ejemplos.svg)
+
+Estas actividades preparan un asistente limitado, verificable y respetuoso con la privacidad para **Expo TecnoJust**.
+
 Estas instrucciones están preparadas para quienes utilizan la herramienta por primera vez. Lee **un paso cada vez** y márcalo cuando lo termines.
 
 | Código en Aules | Actividad |

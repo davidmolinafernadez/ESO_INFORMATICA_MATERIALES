@@ -1,5 +1,9 @@
 # Actividades · Canva y comunicación visual
 
+![Modelos terminados de las cuatro actividades de la UD02](../assets/actividades_ud02_ejemplos.svg)
+
+Estas actividades preparan la identidad visual de **Expo TecnoJust** y reutilizan el mensaje definido en la UD01.
+
 Estas instrucciones están preparadas para quienes utilizan la herramienta por primera vez. Lee **un paso cada vez** y márcalo cuando lo termines.
 
 | Código en Aules | Actividad |

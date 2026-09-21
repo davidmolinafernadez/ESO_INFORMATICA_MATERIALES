@@ -1,5 +1,9 @@
 # Actividades · Scratch avanzado y creación de videojuegos
 
+![Modelos terminados de las cuatro actividades de la UD03](../assets/actividades_ud03_ejemplos.svg)
+
+Estas actividades construyen por partes el videojuego de **Expo TecnoJust**.
+
 Estas instrucciones están preparadas para quienes utilizan la herramienta por primera vez. Lee **un paso cada vez** y márcalo cuando lo termines.
 
 | Código en Aules | Actividad |

@@ -1,5 +1,9 @@
 # Actividades · Introducción a Python
 
+![Modelos terminados de las cuatro actividades de la UD06](../assets/actividades_ud06_ejemplos.svg)
+
+Estas actividades practican por separado las piezas que utilizarás en la aplicación Python final de **Expo TecnoJust**.
+
 Estas instrucciones están preparadas para quienes utilizan la herramienta por primera vez. Lee **un paso cada vez** y márcalo cuando lo termines.
 
 | Código en Aules | Actividad |

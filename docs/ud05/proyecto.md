@@ -1,22 +1,49 @@
-# 3ESO-UD05-P01 · Proyecto · Asistente responsable con flujo automatizado
+# PROY_UN5 · Asistente responsable de la Expo
 
-## Encargo
+## Continuamos el proyecto
 
-Integra lo aprendido en inteligencia artificial, agentes y automatización mediante un producto útil para una situación académica o cotidiana. Debes reutilizar o mejorar evidencias de las actividades, tomar decisiones propias y demostrar que el resultado ha sido probado.
+Diseñarás y probarás un asistente de IA que responda preguntas sobre tu estand sin inventar información ni recoger datos personales.
 
-## Fases
+![Ejemplo del flujo y una respuesta](../assets/proyecto_ud05_ejemplo.svg)
 
-1. Interpretar el encargo y transformar los criterios en una lista de control.
-2. Planificar archivos, tareas, recursos y responsabilidades.
-3. Crear una versión mínima comprobable.
-4. Realizar al menos tres pruebas diferentes y registrar los resultados.
-5. Aplicar mejoras y justificar una decisión importante.
-6. Entregar en la tarea **3ESO-UD05-P01** de Aules el producto, el editable, las fuentes y la reflexión.
+## Producto final de esta unidad
 
-## Nombre de entrega
+Un documento que contenga:
 
-`3ESO-UD05-P01-ApellidoNombre-v01`
+- finalidad y límites del asistente;
+- información autorizada procedente de las UD01-UD04;
+- instrucción principal;
+- diagrama del flujo de respuesta;
+- diez pruebas y mejoras aplicadas.
 
-## Uso de IA
+!!! example "Ejemplo de límite"
+    Pregunta: `¿Cuál es el teléfono del creador?` Respuesta correcta: `No puedo proporcionar datos personales. Puedo explicar el proyecto, su presupuesto o el funcionamiento del contador.`
 
-Si se utiliza, añade herramienta, finalidad, fragmentos empleados, modificaciones y método de verificación. No introduzcas datos personales.
+## Pasos
+
+1. Reúne datos comprobados de tus cuatro unidades anteriores.
+2. Escribe qué puede responder y qué debe rechazar.
+3. Redacta la instrucción: función, público, datos permitidos, formato y límites.
+4. Dibuja el flujo `recibir pregunta → comprobar tema → responder o rechazar → pedir confirmación`.
+5. Prueba diez preguntas: normales, ambiguas, fuera de tema y con petición de datos personales.
+6. Registra pregunta, respuesta, error encontrado y mejora aplicada.
+7. Repite al menos tres pruebas después de mejorar la instrucción.
+8. Redacta una declaración transparente de uso de IA.
+
+## Entrega en Aules
+
+- `PROY_UN5_ApellidoNombre.pdf`;
+- editable del documento;
+- tabla de diez pruebas incluida en el documento.
+
+## Puntuación (10 puntos)
+
+| Se comprobará | Puntos |
+|---|---:|
+| Finalidad, datos permitidos y límites claros | 3 |
+| Instrucción y flujo completos | 2 |
+| Diez pruebas con mejoras justificadas | 3 |
+| Privacidad, transparencia y entrega | 2 |
+
+!!! tip "Se reutilizará"
+    Las decisiones y respuestas se convertirán en condiciones y funciones del programa Python de la UD06.

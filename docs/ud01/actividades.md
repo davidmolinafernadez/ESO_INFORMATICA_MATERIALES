@@ -1,5 +1,9 @@
 # Actividades · Repaso digital, ofimática y Excel
 
+![Modelos terminados de las cuatro actividades de la UD01](../assets/actividades_ud01_ejemplos.svg)
+
+Estas actividades preparan el dossier y el presupuesto de **Expo TecnoJust**. Usa los modelos para comprobar el aspecto y los resultados esperados.
+
 Estas instrucciones están preparadas para quienes utilizan la herramienta por primera vez. Lee **un paso cada vez** y márcalo cuando lo termines.
 
 | Código en Aules | Actividad |

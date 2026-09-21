@@ -1,22 +1,47 @@
-# 3ESO-UD04-P01 · Proyecto · Prototipo simulado con sensores
+# PROY_UN4 · Contador inteligente para el estand
 
-## Encargo
+## Continuamos el proyecto
 
-Integra lo aprendido en micro:bit y sistemas físicos mediante un producto útil para una situación académica o cotidiana. Debes reutilizar o mejorar evidencias de las actividades, tomar decisiones propias y demostrar que el resultado ha sido probado.
+Ahora crearás en el simulador de **MakeCode micro:bit** un prototipo para contar visitantes y avisar cuando el estand alcance su capacidad máxima.
 
-## Fases
+![Ejemplo del simulador y su lógica](../assets/proyecto_ud04_ejemplo.svg)
 
-1. Interpretar el encargo y transformar los criterios en una lista de control.
-2. Planificar archivos, tareas, recursos y responsabilidades.
-3. Crear una versión mínima comprobable.
-4. Realizar al menos tres pruebas diferentes y registrar los resultados.
-5. Aplicar mejoras y justificar una decisión importante.
-6. Entregar en la tarea **3ESO-UD04-P01** de Aules el producto, el editable, las fuentes y la reflexión.
+## Funcionamiento obligatorio
 
-## Nombre de entrega
+- Botón A: entra una persona y el contador aumenta.
+- Botón B: sale una persona y el contador disminuye, pero nunca baja de 0.
+- A+B: reinicia el contador después de confirmar.
+- La pantalla muestra el número de personas.
+- Con 8 o más personas muestra un aviso y un icono de alerta.
 
-`3ESO-UD04-P01-ApellidoNombre-v01`
+!!! example "Prueba esperada"
+    Inicio `0` → pulsa A tres veces → muestra `3` → pulsa B → muestra `2` → alcanza `8` → aparece `AFORO COMPLETO` y un icono de alerta.
 
-## Uso de IA
+## Pasos
 
-Si se utiliza, añade herramienta, finalidad, fragmentos empleados, modificaciones y método de verificación. No introduzcas datos personales.
+1. Abre MakeCode para micro:bit en Firefox y crea un proyecto nuevo.
+2. Crea la variable `personas` y fíjala a 0 al iniciar.
+3. Programa A, B y A+B con las reglas anteriores.
+4. Añade una condición para mostrar la alerta cuando `personas >= 8`.
+5. Dibuja un esquema `entrada → proceso → salida`.
+6. Completa cinco pruebas, incluidos `B con 0` y `A hasta 8`.
+7. Corrige los fallos y descarga el archivo del proyecto.
+8. Si hay placa física, pruébala; si no, la simulación es suficiente.
+
+## Entrega en Aules
+
+- archivo descargado de MakeCode (`.hex`);
+- enlace compartido, si el profesor lo solicita;
+- `PROY_UN4_ApellidoNombre_MEMORIA.pdf` con esquema, capturas y pruebas.
+
+## Puntuación (10 puntos)
+
+| Se comprobará | Puntos |
+|---|---:|
+| Los tres controles modifican bien el contador | 3 |
+| La condición de aforo y el límite 0 funcionan | 3 |
+| Esquema y cinco pruebas documentadas | 2 |
+| Archivos y explicación completos | 2 |
+
+!!! tip "Se reutilizará"
+    En la UD05 diseñarás un asistente que explicará a los visitantes cómo funciona este prototipo.

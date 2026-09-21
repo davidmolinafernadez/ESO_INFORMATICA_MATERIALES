@@ -1,5 +1,9 @@
 # Actividades · Micro:bit y sistemas físicos
 
+![Modelos terminados de las cuatro actividades de la UD04](../assets/actividades_ud04_ejemplos.svg)
+
+Estas actividades preparan el contador inteligente del estand y su plan de pruebas.
+
 Estas instrucciones están preparadas para quienes utilizan la herramienta por primera vez. Lee **un paso cada vez** y márcalo cuando lo termines.
 
 | Código en Aules | Actividad |
