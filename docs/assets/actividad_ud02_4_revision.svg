@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="title desc">
+<title id="title">Actividad 4: panel de revisión con antes y después</title>
+<desc id="desc">Ficha horizontal con tabla de cinco comprobaciones y dos miniaturas que muestran la mejora del tamaño y el contraste de la fecha de una invitación.</desc>
+<rect width="1100" height="660" rx="20" fill="#eef4f0"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="44" font-size="25" font-weight="bold" fill="#173d34">04 · REVISAR Y MOSTRAR UNA MEJORA</text>
+<text x="32" y="77" font-size="17" fill="#35564e">Ejemplo de ficha A4 horizontal · Observaciones sobre tu propio diseño.</text>
+<rect x="30" y="104" width="1040" height="524" rx="10" fill="white" stroke="#b3c7bc" stroke-width="2"/>
+<path d="M40 104 H1060 Q1070 104 1070 114 V164 H30 V114 Q30 104 40 104" fill="#173d34"/>
+<text x="52" y="143" font-size="22" font-weight="bold" fill="white">REVISIÓN DE MI INVITACIÓN · ACT_UN2_4</text>
+<text x="52" y="202" font-size="19" font-weight="bold" fill="#173d34">COMPROBACIONES</text>
+<rect x="52" y="220" width="490" height="40" fill="#e5eee9"/>
+<g fill="#173d34" font-size="15" font-weight="bold"><text x="63" y="246">Aspecto</text><text x="184" y="246">Estado</text><text x="307" y="246">Evidencia o mejora</text></g>
+<g stroke="#d3dfd8"><path d="M52 324 H542 M52 388 H542 M52 452 H542 M52 516 H542 M52 580 H542"/></g>
+<g fill="#233f36" font-size="15">
+<text x="63" y="292">Contraste</text><text x="184" y="284">Por mejorar</text><text x="307" y="284">Fecha sobre fondo</text><text x="307" y="306">liso y oscuro.</text>
+<text x="63" y="356">Tamaño</text><text x="184" y="348">Por mejorar</text><text x="307" y="348">Aumentar letra</text><text x="307" y="370">de la fecha.</text>
+<text x="63" y="420">Lectura</text><text x="184" y="420">Correcto</text><text x="307" y="412">Título primero;</text><text x="307" y="434">datos después.</text>
+<text x="63" y="484">Autoría</text><text x="184" y="484">Correcto</text><text x="307" y="476">Ilustración propia,</text><text x="307" y="498">hecha con formas.</text>
+<text x="63" y="548">Licencia</text><text x="184" y="548">No se aplica</text><text x="307" y="540">No uso recursos</text><text x="307" y="562">ajenos.</text>
+</g>
+<g fill="#173d34" font-size="18" font-weight="bold"><text x="573" y="202">ANTES</text><text x="834" y="202">DESPUÉS</text></g>
+<rect x="573" y="220" width="210" height="250" fill="#172b49"/>
+<rect x="834" y="220" width="210" height="250" fill="#172b49"/>
+<g fill="white" font-size="22" font-weight="bold"><text x="592" y="260">PAPEL CERO</text><text x="853" y="260">PAPEL CERO</text></g>
+<g fill="#fbe58a"><circle cx="678" cy="329" r="43"/><circle cx="939" cy="329" r="43"/></g>
+<g fill="white" stroke="#172b49" stroke-width="3"><path d="M660 303 H686 L698 315 V354 H660 Z"/><path d="M921 303 H947 L959 315 V354 H921 Z"/></g>
+<text x="589" y="418" font-size="10" fill="#71829a">Fecha por confirmar</text>
+<rect x="843" y="390" width="192" height="51" rx="4" fill="#fbe58a"/>
+<text x="853" y="421" font-size="17" font-weight="bold" fill="#172b49">Fecha por confirmar</text>
+<path d="M791 345 H822 M812 335 L822 345 L812 355" fill="none" stroke="#173d34" stroke-width="4"/>
+<rect x="573" y="488" width="471" height="109" rx="6" fill="#e5eee9"/>
+<text x="588" y="515" font-size="17" font-weight="bold" fill="#173d34">HE CAMBIADO… PORQUE…</text>
+<g font-size="16" fill="#233f36"><text x="588" y="544">He ampliado la fecha y añadido una franja clara</text><text x="588" y="571">porque antes costaba leerla sobre el fondo.</text></g>
+</g></svg>

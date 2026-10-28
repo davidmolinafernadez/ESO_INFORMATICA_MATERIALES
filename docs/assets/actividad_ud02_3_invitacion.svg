@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="title desc">
+<title id="title">Actividad 3: una invitación en dos formatos</title>
+<desc id="desc">Modelo ficticio de Papel Cero: pantalla con texto e ilustración en dos zonas y cartel A4 con composición vertical. Ambos incluyen fecha y lugar por confirmar.</desc>
+<rect width="1100" height="660" rx="20" fill="#edf3f6"/>
+<g font-family="Arial, sans-serif">
+<text x="32" y="42" font-size="25" font-weight="bold" fill="#172b49">03 · INVITAR A UN EVENTO</text>
+<text x="32" y="74" font-size="17" fill="#33465c">Mismo mensaje y colores; cambia la distribución para cada soporte.</text>
+<text x="32" y="120" font-size="19" font-weight="bold" fill="#172b49">PANTALLA · 1920 × 1080 px</text>
+<rect x="32" y="142" width="648" height="365" rx="8" fill="#172b49"/>
+<text x="60" y="183" font-size="16" fill="#fbe58a">EXPO TECNOJUST</text>
+<text x="60" y="247" font-size="44" font-weight="bold" fill="white">PAPEL</text>
+<text x="60" y="297" font-size="44" font-weight="bold" fill="white">CERO</text>
+<text x="60" y="344" font-size="20" fill="white">Menos papel, más ideas</text>
+<circle cx="530" cy="287" r="103" fill="#fbe58a"/>
+<path d="M485 226 H548 L579 258 V349 H485 Z" fill="white" stroke="#172b49" stroke-width="5"/>
+<path d="M548 226 V258 H579 M503 281 H559 M503 300 H547 M503 319 H539" fill="none" stroke="#172b49" stroke-width="5"/>
+<rect x="32" y="408" width="648" height="99" fill="#fbe58a"/>
+<text x="60" y="440" font-size="20" font-weight="bold" fill="#172b49">VEN A PROBAR NUESTRA SOLUCIÓN</text>
+<text x="60" y="477" font-size="17" fill="#172b49">Fecha por confirmar · Lugar por confirmar</text>
+<text x="735" y="120" font-size="19" font-weight="bold" fill="#172b49">PAPEL · A4 VERTICAL</text>
+<rect x="735" y="142" width="330" height="467" rx="5" fill="#172b49"/>
+<text x="900" y="178" text-anchor="middle" font-size="14" fill="#fbe58a">EXPO TECNOJUST</text>
+<text x="900" y="219" text-anchor="middle" font-size="32" font-weight="bold" fill="white">PAPEL CERO</text>
+<text x="900" y="249" text-anchor="middle" font-size="17" fill="white">Menos papel, más ideas</text>
+<circle cx="900" cy="355" r="77" fill="#fbe58a"/>
+<path d="M869 308 H910 L931 329 V401 H869 Z" fill="white" stroke="#172b49" stroke-width="4"/>
+<path d="M910 308 V329 H931 M881 348 H919 M881 365 H913 M881 382 H905" fill="none" stroke="#172b49" stroke-width="4"/>
+<rect x="735" y="454" width="330" height="155" fill="#fbe58a"/>
+<text x="900" y="487" text-anchor="middle" font-size="18" font-weight="bold" fill="#172b49">VEN A PROBAR</text>
+<text x="900" y="513" text-anchor="middle" font-size="18" font-weight="bold" fill="#172b49">NUESTRA SOLUCIÓN</text>
+<text x="900" y="550" text-anchor="middle" font-size="16" fill="#172b49">Fecha por confirmar</text>
+<text x="900" y="578" text-anchor="middle" font-size="16" fill="#172b49">Lugar por confirmar</text>
+<text x="32" y="554" font-size="18" font-weight="bold" fill="#172b49">1. Título e ilustración protagonistas</text>
+<text x="32" y="584" font-size="18" fill="#33465c">2. Franja con los datos y la invitación</text>
+<text x="32" y="614" font-size="18" fill="#33465c">3. Elementos reorganizados, sin estirar</text>
+</g></svg>
