@@ -7,6 +7,31 @@
 
 Al finalizar la explicación debes poder **definir**, **aplicar**, **comprobar** y **explicar con tus palabras** las ideas de esta unidad. El profesor puede proyectar esta página en **Modo clase** y avanzar apartado por apartado.
 
+## Vídeo explicativo
+
+**[Mi primer juego · MakeCode Arcade](https://www.youtube.com/watch?v=5ZuBj4zjwe4)** · OBO We Teach Robotics · En español.
+
+Refuerza los apartados 1, 2 y 3: crear un personaje, moverlo y sumar puntos al recoger comida. Los conceptos de eventos y variables se aplican aquí con bloques de MakeCode Arcade.
+
+**Cómo verlo:** Visualización completa, unos 5 minutos. Pausa en 1:50 para identificar la comida y en 3:36 para explicar qué debe ocurrir al tocarla.
+
+<div class="lesson-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/5ZuBj4zjwe4" title="Mi primer juego · MakeCode Arcade" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+[Abrir el vídeo en su página original](https://www.youtube.com/watch?v=5ZuBj4zjwe4) si el reproductor no carga.
+
+**Antes de verlo:** ¿Qué debe cambiar en el juego cuando el personaje recoge un objeto?
+
+**Después del vídeo, comprueba que lo has entendido:**
+
+1. ¿Qué bloques permiten controlar al protagonista?
+2. ¿Qué evento detecta el contacto con la comida?
+3. ¿Qué dato representa los puntos y cuándo cambia?
+
+!!! example "Del vídeo a la práctica"
+    Crea una versión con un personaje y un objeto que dé puntos. Cambia la cantidad de puntos que se obtiene y comprueba el resultado en el simulador. Explica qué bloque has modificado.
+
 ## 1. Diseño del juego
 
 ### Idea clave

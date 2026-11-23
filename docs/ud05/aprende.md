@@ -7,6 +7,31 @@
 
 Al finalizar la explicación debes poder **definir**, **aplicar**, **comprobar** y **explicar con tus palabras** las ideas de esta unidad. El profesor puede proyectar esta página en **Modo clase** y avanzar apartado por apartado.
 
+## Vídeo explicativo
+
+**[¿Qué es y cómo funciona la inteligencia artificial?](https://www.youtube.com/watch?v=_tA5cinv0U8)** · Derivando · Eduardo Sáenz de Cabezón · En español.
+
+Refuerza el apartado 1: qué es la IA y cómo se relaciona con el aprendizaje a partir de datos. Sirve como repaso antes de estudiar instrucciones, agentes y automatización en los apartados siguientes.
+
+**Cómo verlo:** Visualización de unos 8 minutos y medio, con pausas para explicar los ejemplos. Quédate con las ideas generales; no necesitas memorizar los nombres de los algoritmos que se mencionan.
+
+<div class="lesson-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/_tA5cinv0U8" title="¿Qué es y cómo funciona la inteligencia artificial?" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+[Abrir el vídeo en su página original](https://www.youtube.com/watch?v=_tA5cinv0U8) si el reproductor no carga.
+
+**Antes de verlo:** Escribe un ejemplo cotidiano de IA y qué datos crees que necesita.
+
+**Después del vídeo, comprueba que lo has entendido:**
+
+1. Explica con tus palabras qué significa aprender a partir de datos.
+2. Elige una aplicación del vídeo e identifica qué recibe y qué produce.
+3. ¿Cómo comprobarías si su resultado es adecuado para una tarea de clase?
+
+!!! example "Del vídeo a la práctica"
+    Conecta el repaso con los apartados 3 y 4: dibuja un asistente que reciba una petición de material, compruebe si faltan datos y prepare un borrador. Marca dónde debe revisar una persona antes de enviar la respuesta. Este diseño se resuelve con la teoría de la unidad.
+
 ## 1. Repaso de fundamentos
 
 ### Idea clave

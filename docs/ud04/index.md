@@ -12,6 +12,7 @@
 
 <div class="hero-actions" markdown>
 [Explicaciones](aprende.md){ .md-button .md-button--primary }
+[Vídeo explicativo](aprende.md#video-explicativo){ .md-button }
 [Actividades](actividades.md){ .md-button }
 [Proyecto](proyecto.md){ .md-button }
 [Entrega en Aules](entrega.md){ .md-button }

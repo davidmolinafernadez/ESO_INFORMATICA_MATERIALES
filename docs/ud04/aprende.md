@@ -7,6 +7,31 @@
 
 Al finalizar la explicación debes poder **definir**, **aplicar**, **comprobar** y **explicar con tus palabras** las ideas de esta unidad. El profesor puede proyectar esta página en **Modo clase** y avanzar apartado por apartado.
 
+## Vídeo explicativo
+
+**[MICROBIT: PROGRAMAR](https://mediateca.educa.madrid.org/video/8btbmjrl48guikja)** · EducaMadrid · CP INF-PRI San Carlos · En español.
+
+Refuerza los apartados 1 y 2: reconocer la placa, entrar en MakeCode y utilizar el simulador. Es un punto de partida para trabajar después entradas, salidas y condiciones.
+
+**Cómo verlo:** Empieza por el tramo 0:00–3:40. Pausa al aparecer el simulador y localiza los elementos en tu propia pantalla. El resto del vídeo queda como apoyo para practicar.
+
+<div class="lesson-video">
+  <iframe src="https://mediateca.educa.madrid.org/video/8btbmjrl48guikja/fs" title="MICROBIT: PROGRAMAR" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+[Abrir el vídeo en su página original](https://mediateca.educa.madrid.org/video/8btbmjrl48guikja) si el reproductor no carga.
+
+**Antes de verlo:** ¿Qué diferencia hay entre el ordenador donde programas y la placa que ejecutará el programa?
+
+**Después del vídeo, comprueba que lo has entendido:**
+
+1. Identifica una entrada y una salida de la placa.
+2. ¿Para qué sirve el simulador de MakeCode?
+3. ¿Qué podrías comprobar sin disponer de una placa física?
+
+!!! example "Del vídeo a la práctica"
+    En MakeCode, programa que al pulsar A aparezca un corazón. Pruébalo en el simulador y anota entrada, acción y salida. Después cambia el icono y repite la prueba.
+
 ## 1. Microcontrolador
 
 ### Idea clave

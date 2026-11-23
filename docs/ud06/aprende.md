@@ -7,6 +7,31 @@
 
 Al finalizar la explicación debes poder **definir**, **aplicar**, **comprobar** y **explicar con tus palabras** las ideas de esta unidad. El profesor puede proyectar esta página en **Modo clase** y avanzar apartado por apartado.
 
+## Vídeo explicativo
+
+**[Curso Python · Sintaxis básica I · Vídeo 3](https://www.youtube.com/watch?v=yppT6GPZMyo)** · Píldoras Informáticas · En español.
+
+Refuerza el apartado 1 y la salida con print del apartado 3: primeras instrucciones, escritura del código y comentarios. Utiliza Thonny para reproducir los ejemplos de clase.
+
+**Cómo verlo:** Mira la explicación inicial de la consola y las primeras instrucciones. Detén la reproducción cuando comience la instalación de Sublime Text: en el aula trabajamos con Thonny.
+
+<div class="lesson-video">
+  <iframe src="https://www.youtube-nocookie.com/embed/yppT6GPZMyo" title="Curso Python · Sintaxis básica I · Vídeo 3" loading="lazy" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>
+</div>
+
+[Abrir el vídeo en su página original](https://www.youtube.com/watch?v=yppT6GPZMyo) si el reproductor no carga.
+
+**Antes de verlo:** ¿Qué esperas que aparezca al ejecutar print("Hola, clase")?
+
+**Después del vídeo, comprueba que lo has entendido:**
+
+1. ¿Qué función cumple print?
+2. ¿Por qué deben estar entre comillas las palabras del saludo?
+3. ¿Para qué sirve un comentario dentro del programa?
+
+!!! example "Del vídeo a la práctica"
+    En Thonny, escribe dos instrucciones print y un comentario que explique qué hace el programa. Ejecuta, cambia un mensaje y vuelve a probar. Quita un paréntesis, lee el error y corrígelo.
+
 ## 1. Programa y sintaxis
 
 ### Idea clave
