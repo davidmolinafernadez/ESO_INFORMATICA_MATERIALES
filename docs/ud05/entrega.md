@@ -10,6 +10,14 @@ La unidad se evalúa mediante evidencias prácticas. **No se realizará examen t
 | Actividad 4 | ACT_UN5_4 | 15 % |
 | Proyecto de unidad | 3ESO-UD05-P01 | 40 % |
 
+## Rúbricas de las actividades
+
+Cada actividad dispone de una rúbrica específica sobre **10 puntos** en su enunciado: [consultar las cuatro rúbricas](actividades.md). Cada una mantiene su peso del **15 %** en la unidad: las cuatro actividades suman **60 %** y el proyecto **40 %**.
+
+La rúbrica específica concreta los criterios de la rúbrica común para cada tarea. La aportación de una actividad a la nota de unidad se calcula como **nota sobre 10 × 0,15**.
+
+Las [prácticas guiadas](practicas-guiadas.md) también incluyen rúbricas para orientar la revisión y la mejora. No añaden un porcentaje adicional a la unidad.
+
 ## Rúbrica común
 
 | Criterio | Avanzado | Adecuado | En proceso | Inicial |
