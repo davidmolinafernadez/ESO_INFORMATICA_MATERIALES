@@ -32,6 +32,10 @@ Refuerza los apartados 1, 2 y 3: crear un personaje, moverlo y sumar puntos al r
 !!! example "Del vídeo a la práctica"
     Crea una versión con un personaje y un objeto que dé puntos. Cambia la cantidad de puntos que se obtiene y comprueba el resultado en el simulador. Explica qué bloque has modificado.
 
+## Guía visual para programar en Scratch
+
+En esta unidad construimos **Croqueta Cósmica**, con Kroki como protagonista. Consulta [las actividades con colores, bloques y pistas](actividades.md#antes-de-arrastrar-bloques) antes de empezar. El vídeo anterior es un refuerzo de conceptos en MakeCode Arcade; sus bloques y menús son diferentes. Las actividades y el proyecto se realizan en **Scratch**.
+
 ## 1. Diseño del juego
 
 ### Idea clave
@@ -39,7 +43,7 @@ Refuerza los apartados 1, 2 y 3: crear un personaje, moverlo y sumar puntos al r
 Mecánicas, objetivo, reglas, dificultad y respuesta al jugador se describen antes de programar. Un prototipo prueba la idea central con pocos elementos.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
     1. Crea proyecto y escribe en papel jugador, objetivo y derrota
     2. Programa solo el movimiento y comprueba que responde
@@ -56,9 +60,9 @@ Mecánicas, objetivo, reglas, dificultad y respuesta al jugador se describen ant
 Teclado, clics, mensajes y eventos propios coordinan objetos sin mezclar todos los guiones. Cada evento tiene una responsabilidad reconocible.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
-    1. Añade evento al pulsar A y evento de colisión
+    1. Añade una bandera amarilla y un bucle naranja con un sensor celeste de tecla o contacto
     2. Cada evento debe producir un único cambio visible
 
 !!! tip "Pregunta al grupo"
@@ -73,7 +77,7 @@ Teclado, clics, mensajes y eventos propios coordinan objetos sin mezclar todos l
 Puntuación, vidas, nivel y tiempo representan el estado. Las variables globales y de objeto se eligen según quién necesita el dato.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
     1. Crea puntos y vidas; fija ambos al inicio
     2. Provoca una colisión y observa qué variable cambia
@@ -90,9 +94,9 @@ Puntuación, vidas, nivel y tiempo representan el estado. Las variables globales
 Condiciones anidadas, bucles y operadores permiten reglas más complejas. Se evita duplicar código creando bloques propios con parámetros.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
-    1. Añade condición si puntos = 5 entonces ganar
+    1. Añade condición verde Puntos > 4 y Nivel = 1 para enviar nuevo_nivel
     2. Prueba 4, 5 y 6 para comprobar el límite
 
 !!! tip "Pregunta al grupo"
@@ -107,10 +111,10 @@ Condiciones anidadas, bucles y operadores permiten reglas más complejas. Se evi
 Los clones generan enemigos u objetos reutilizables. Los niveles modifican velocidad, cantidad o reglas de forma gradual y comprobable.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
-    1. Crea función crearEnemigo y llámala cada dos segundos
-    2. Deben aparecer varios enemigos sin duplicar bloques
+    1. Crea el bloque rosa crear enemigo con crear clon de mí mismo; llámalo al inicio y al recibir nuevo_nivel
+    2. El original queda oculto; al comenzar como clon se muestra cada copia
 
 !!! tip "Pregunta al grupo"
     ¿Qué decisión tomarías al aplicar «Clones y niveles» y con qué evidencia demostrarías que funciona correctamente?
@@ -124,7 +128,7 @@ Los clones generan enemigos u objetos reutilizables. Los niveles modifican veloc
 Una tabla registra caso, resultado esperado, resultado real y corrección. Probar con otras personas revela dificultades y errores que el autor no ve.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
     1. Juega tres veces y registra fallo, causa y cambio
     2. Repite la prueba después de corregir
@@ -141,9 +145,9 @@ Una tabla registra caso, resultado esperado, resultado real y corrección. Proba
 Instrucciones, controles, créditos y licencia acompañan al juego. Se evita contenido ofensivo, datos personales o mecánicas manipuladoras.
 
 !!! example "Demostración paso a paso en LliureX"
-    **Abre:** Menú de aplicaciones → Internet → Firefox → MakeCode Arcade
+    **Abre:** Menú de aplicaciones → Internet → Firefox → Scratch → Crear
 
-    1. Pulsa Compartir, escribe nombre y genera enlace
+    1. Guarda una copia .sb3 con Archivo → Guardar en tu ordenador; si publicas un enlace, revisa instrucciones y créditos
     2. Abre el enlace en ventana privada antes de Aules
 
 !!! tip "Pregunta al grupo"

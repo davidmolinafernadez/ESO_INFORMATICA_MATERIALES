@@ -8,7 +8,9 @@
 
 ## Producto
 
-**Videojuego completo con niveles**
+**Croqueta Cósmica: rescate en la nevera galáctica** · Videojuego de esquivar y recoger, con dos niveles.
+
+Serás **Kroki**, una croqueta astronauta con más valor que sentido común. Recoge quesitos de combustible, esquiva brócolis mutantes y reúne energía para escapar antes de acabar en la cena de un alien.
 
 <div class="hero-actions" markdown>
 [Explicaciones](aprende.md){ .md-button .md-button--primary }
